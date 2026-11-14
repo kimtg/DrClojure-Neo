@@ -13,3 +13,4 @@ ccw.repl.cmdhistory.prefs
 .lein-repl-history
 .nrepl-port
 /.cpcache
+/.vscode

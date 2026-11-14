@@ -249,8 +249,7 @@
                                    (clojure.core/require '[clojure.repl :refer [doc source apropos dir pst]])
                                    (clojure.core/require '[clojure.pprint :refer [pprint]])
                                    (catch Throwable _ nil))
-                                 (let [rdr (LineNumberingPushbackReader. (StringReader. (str code "\n")))
-                                       val (clojure.lang.Compiler/load rdr)]
+                                 (let [val (load-string code)]
                                    {:status :ok :value val}))
                                (catch InterruptedException _
                                  {:status :interrupted})
